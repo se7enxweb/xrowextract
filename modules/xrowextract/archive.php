@@ -4,7 +4,7 @@
  * archive, one CSV file per class. The selection (nodes, classes, format)
  * is kept in the session; every button also works without JavaScript.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package kernel
  */
