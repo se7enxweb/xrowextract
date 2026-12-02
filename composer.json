@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/xrowextract",
     "description": "Export and import content of an Exponential site: one class or a whole site as CSV, XML, JSON or content packages, with filters, presets, previews, background jobs, schedules, delivery destinations and an export history.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential legacy",
@@ -54,7 +54,7 @@
         "ext-ctype": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "ext-dom": "Importing XML content files and content packages",
@@ -65,6 +65,7 @@
         "ext-curl": "HTTP, S3, WebDAV and FTP delivery destinations"
     },
     "extra": {
+        "exponential-extension-name": "xrowextract",
         "ezpublish-legacy-extension-name": "xrowextract",
         "installer-name": "xrowextract"
     }
