@@ -65,6 +65,7 @@
         "ext-curl": "HTTP, S3, WebDAV and FTP delivery destinations"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "xrowextract",
         "ezpublish-legacy-extension-name": "xrowextract",
         "installer-name": "xrowextract"

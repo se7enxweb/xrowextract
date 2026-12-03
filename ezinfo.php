@@ -14,7 +14,8 @@ class xrowextractInfo
     {
         return array(
             'Name' => "Exponential xrowextract extension",
-            'Version' => "2.5.26",
+            'Version' => "2.5.27",
+            'Official status' => "Supported",
             'Copyright' => "Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved. 2008 - 2013 xrow GmbH",
             'Author' => "xrow GmbH, 7x",
             'License' => "GNU General Public License v2.0 (or any later version)",

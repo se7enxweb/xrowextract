@@ -477,3 +477,5 @@ was discontinued by its creator after about eighteen years, as a CSV export of o
 Exponential and has grown it into a complete export and import tool: other formats, content packages, presets,
 schedules, destinations, history, a requirements check, PHP 8.1 to 8.5 support and translations. The detailed
 technical notes (filter grammar, preview, manifest, release gate) are in [README.txt](README.txt).
+
+**Official status:** Officially Supported for Exponential 6.
