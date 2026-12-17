@@ -463,7 +463,7 @@ bin/check.sh --only=lint,unit
 - `tests/integration/views.py` and `views_post.py`: every admin view in a browser (Playwright), with hostile input.
 
 PHPStan needs the Exponential kernel classes: set `EXPONENTIAL_ROOT` to an Exponential checkout. The GitHub workflow
-`.github/workflows/check.yml` runs the gate on PHP 8.1 to 8.5. Pull requests are welcome at
+`.github/workflows/check.yml` runs the gate on PHP 8.1 to 8.6. Pull requests are welcome at
 <https://github.com/se7enxweb/xrowextract>.
 
 ## License
@@ -475,7 +475,7 @@ GNU General Public License v2.0 (or any later version). See [LICENSE.txt](LICENS
 xrowextract was written by Björn Dieding at xrow GmbH around 2008 for eZ Publish, the content management system that
 was discontinued by its creator after about eighteen years, as a CSV export of one class. 7x maintains it for
 Exponential and has grown it into a complete export and import tool: other formats, content packages, presets,
-schedules, destinations, history, a requirements check, PHP 8.1 to 8.5 support and translations. The detailed
+schedules, destinations, history, a requirements check, PHP 8.1 to 8.6 support and translations. The detailed
 technical notes (filter grammar, preview, manifest, release gate) are in [README.txt](README.txt).
 
 **Official status:** Officially Supported for Exponential 6.
